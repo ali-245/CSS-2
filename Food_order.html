@@ -1,0 +1,344 @@
+<!-- <!DOCTYPE html>
+<html>
+
+<head>
+    <title>Food Order Form</title>
+</head>
+
+<body>
+
+    <h1>Food Order Form</h1>
+
+    <hr>
+
+    <form>
+
+        <label>Customer Name:</label><br>
+        <input type="text"><br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email"><br><br>
+
+        <label>Delivery Address:</label><br>
+        <textarea rows="4" cols="40"></textarea>
+
+        <br><br>
+
+        <h2>Select Food</h2>
+
+        <input type="checkbox"> Pizza <br>
+        <input type="checkbox"> Burger <br>
+        <input type="checkbox"> Shawarma <br>
+        <input type="checkbox"> Fries <br>
+        <input type="checkbox"> Sandwich <br>
+        <input type="checkbox"> Loaded Fries <br>
+        <input type="checkbox"> Pizza Fries <br>
+
+        <br>
+
+        <h2>Select Drink</h2>
+
+        <select>
+            <option>Coca Cola</option>
+            <option>Pepsi</option>
+            <option>7UP</option>
+            <option>Sprite</option>
+        </select>
+
+        <br><br>
+
+        <label>Quantity:</label><br>
+        <input type="number"><br><br>
+
+        <label>Delivery Date:</label><br>
+        <input type="date"><br><br>
+
+        <label>Delivery Time:</label><br>
+        <input type="time"><br><br>
+
+        <label>Payment Method:</label><br>
+
+        <input type="radio" name="payment"> Cash
+
+        <input type="radio" name="payment"> Card
+
+        <br><br>
+
+        <label>Extra Notes:</label><br>
+
+        <textarea rows="5" cols="40"></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Place Order">
+
+        <input type="reset" value="Clear">
+
+    </form>
+
+    <hr>
+
+    <h2>Today's Menu</h2>
+
+    <table border="1">
+
+        <tr>
+            <th>Food</th>
+            <th>Price</th>
+        </tr>
+
+        <tr>
+            <td>Pizza</td>
+            <td>900</td>
+        </tr>
+
+        <tr>
+            <td>Burger</td>
+            <td>450</td>
+        </tr>
+
+        <tr>
+            <td>Fries</td>
+            <td>300</td>
+        </tr>
+
+        <tr>
+            <td>Shawarma</td>
+            <td>350</td>
+        </tr>
+
+        <tr>
+            <td>Loaded Fries</td>
+            <td>650</td>
+        </tr>
+
+        <tr>
+            <td>Pizza Fries</td>
+            <td>450</td>
+        </tr>
+
+    </table>
+
+</body>
+
+</html> -->
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Food Order Form</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 20px;
+        }
+
+        h1{
+            text-align: center;
+            color: darkred;
+        }
+
+        h2{
+            color: darkblue;
+        }
+
+        form{
+            background-color: white;
+            padding: 20px;
+            border: 1px solid gray;
+            border-radius: 8px;
+        }
+
+        label{
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        textarea{
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            border: 1px solid gray;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="checkbox"],
+        input[type="radio"]{
+            width: auto;
+            margin-right: 5px;
+        }
+
+        input[type="submit"],
+        input[type="reset"]{
+            width: auto;
+            background-color: darkred;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+
+        input[type="submit"]:hover,
+        input[type="reset"]:hover{
+            background-color: green;
+        }
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            margin-top: 20px;
+        }
+
+        th{
+            background-color: darkred;
+            color: white;
+            padding: 10px;
+        }
+
+        td{
+            border: 1px solid gray;
+            padding: 10px;
+            text-align: center;
+        }
+
+        tr:nth-child(even){
+            background-color: #f2f2f2;
+        }
+
+        hr{
+            border: 1px solid gray;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Food Order Form</h1>
+
+    <hr>
+
+    <form>
+
+        <label>Customer Name:</label><br>
+        <input type="text"><br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email"><br><br>
+
+        <label>Delivery Address:</label><br>
+        <textarea rows="4" cols="40"></textarea>
+
+        <br><br>
+
+        <h2>Select Food</h2>
+
+        <input type="checkbox"> Pizza <br>
+        <input type="checkbox"> Burger <br>
+        <input type="checkbox"> Shawarma <br>
+        <input type="checkbox"> Fries <br>
+        <input type="checkbox"> Sandwich <br>
+        <input type="checkbox"> Loaded Fries <br>
+        <input type="checkbox"> Pizza Fries <br>
+
+        <br>
+
+        <h2>Select Drink</h2>
+
+        <select>
+            <option>Coca Cola</option>
+            <option>Pepsi</option>
+            <option>7UP</option>
+            <option>Sprite</option>
+        </select>
+
+        <br><br>
+
+        <label>Quantity:</label><br>
+        <input type="number"><br><br>
+
+        <label>Delivery Date:</label><br>
+        <input type="date"><br><br>
+
+        <label>Delivery Time:</label><br>
+        <input type="time"><br><br>
+
+        <label>Payment Method:</label><br>
+
+        <input type="radio" name="payment"> Cash
+        <input type="radio" name="payment"> Card
+
+        <br><br>
+
+        <label>Extra Notes:</label><br>
+
+        <textarea rows="5" cols="40"></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Place Order">
+        <input type="reset" value="Clear">
+
+    </form>
+
+    <hr>
+
+    <h2>Today's Menu</h2>
+
+    <table border="1">
+
+        <tr>
+            <th>Food</th>
+            <th>Price</th>
+        </tr>
+
+        <tr>
+            <td>Pizza</td>
+            <td>900</td>
+        </tr>
+
+        <tr>
+            <td>Burger</td>
+            <td>450</td>
+        </tr>
+
+        <tr>
+            <td>Fries</td>
+            <td>300</td>
+        </tr>
+
+        <tr>
+            <td>Shawarma</td>
+            <td>350</td>
+        </tr>
+
+        <tr>
+            <td>Loaded Fries</td>
+            <td>650</td>
+        </tr>
+
+        <tr>
+            <td>Pizza Fries</td>
+            <td>450</td>
+        </tr>
+
+    </table>
+
+</body>
+
+</html>
